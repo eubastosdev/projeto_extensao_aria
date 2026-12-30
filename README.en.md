@@ -47,7 +47,7 @@ HTML5 · CSS3 · JavaScript · WebVTT, with no framework or build step
 
 ## Getting started
 
-Clone the repository and open `index.html` in your browser:
+Clone the repository and open `projeto_extensao_aria/index.html` in your browser:
 
 ```bash
 git clone https://github.com/eubastosdev/projeto_extensao_aria.git
