@@ -1,87 +1,84 @@
+**Português** · [English](README.en.md)
+
 # Web para Todos
 
 **Acessibilidade digital começa quando todas as pessoas são consideradas.**
 
-O **Web para Todos** é um projeto autoral de extensão universitária dedicado a ampliar a conversa sobre acessibilidade e inclusão de pessoas com deficiência em aplicações web e em outras experiências digitais. A proposta combina informação, exemplos interativos e uma atividade formativa para aproximar o tema da comunidade.
+Site educativo sobre acessibilidade digital, criado como projeto de extensão universitária. Ele explica as barreiras que pessoas com deficiência encontram na web e deixa o visitante comparar, na prática, uma interface com barreira e a versão corrigida.
 
-## Contexto
+**No ar:** [webparatodos.vercel.app](https://webparatodos.vercel.app)
 
-A internet participa de atividades essenciais: estudar, trabalhar, acessar serviços, buscar informação e se comunicar. Apesar disso, muitas interfaces ainda pressupõem que toda pessoa enxerga, ouve, compreende e interage da mesma maneira. Uma imagem sem descrição, um vídeo sem legenda, um controle que exige mouse ou uma instrução confusa podem transformar uma tarefa simples em uma barreira.
+## Por que este projeto existe
 
-Essas barreiras não estão nas pessoas. Elas surgem de escolhas feitas ao planejar, escrever, desenhar e desenvolver produtos digitais. Por isso, a acessibilidade deve fazer parte do projeto desde o início e ser avaliada com a participação de quem utiliza diferentes formas de acesso.
+Estudar, trabalhar e acessar serviços depende cada vez mais da internet, mas muitas interfaces supõem que todos enxergam, ouvem e usam o mouse da mesma forma. Uma imagem sem descrição ou um vídeo sem legenda já bastam para impedir alguém de concluir uma tarefa.
 
-## Proposta
+Essas barreiras não estão nas pessoas: vêm de escolhas de projeto. Por isso, o site apresenta o problema e também formas de resolvê-lo.
 
-O projeto usa o próprio site como espaço de aprendizagem. Enquanto conhece o tema, o visitante encontra recursos e exemplos que mostram como uma experiência digital pode oferecer diferentes caminhos para chegar ao mesmo conteúdo. A linguagem busca ser clara para quem está começando, sem deixar de apresentar práticas úteis para quem cria aplicações.
+## O que você encontra no site
 
-A proposta contempla diferentes necessidades, incluindo as relacionadas à visão, à audição, à mobilidade e à compreensão. Nenhuma dessas categorias representa todas as experiências de uma pessoa com deficiência; elas servem como ponto de partida para reconhecer barreiras e conversar sobre soluções.
+- **Acessibilidade:** o que é e os quatro princípios da WCAG
+- **Pessoas e barreiras:** exemplos ligados à visão, à audição, à mobilidade e à compreensão
+- **Vídeo:** apresentação com legenda e transcrição; a versão em Libras está em produção
+- **Laboratório:** compare uma barreira com a alternativa acessível e veja o código
+- **Quiz:** revisão das ideias principais
+- **Workshop:** roteiro para levar o tema a turmas e eventos
 
-## Objetivo
+O conteúdo é voltado ao público geral, a estudantes, a educadores e a quem cria produtos digitais.
 
-**Objetivo geral:** promover a conscientização sobre a importância da acessibilidade digital e incentivar a criação de aplicações mais inclusivas.
+## Recursos de acessibilidade
 
-**Objetivos específicos:**
+- Navegação completa por teclado, com foco visível
+- Estrutura semântica
+- Ajuste do tamanho do texto, alto contraste e destaque de links
+- Preferências de leitura salvas no navegador
+- Respeito a `prefers-reduced-motion`
 
-- Explicar, de forma acessível, como barreiras digitais afetam a participação das pessoas.
-- Apresentar exemplos de boas práticas de conteúdo, interação e desenvolvimento web.
-- Permitir que o público compare barreiras e correções em um laboratório interativo.
-- Estimular a reflexão por meio de um quiz e de uma proposta de workshop.
-- Oferecer o conteúdo audiovisual em formatos complementares, como legendas, transcrição e interpretação em Libras.
+### Como foi verificado
 
-## Para quem é
+- **axe-core**, com as regras da WCAG 2.2 nível AA, em telas de 320, 375, 768, 1024 e 1280 px: nenhuma violação
+- **Teste manual** da navegação pela tecla Tab, do contraste do foco, do texto ampliado ao máximo e do modo de alto contraste
+- **Player** testado com o vídeo real e a legenda
 
-O Web para Todos se dirige ao público geral, a estudantes, educadores e a pessoas que participam da criação de produtos digitais. O conteúdo foi pensado para apoiar tanto uma visita individual quanto conversas em sala de aula, eventos e ações de extensão.
+O site **ainda não foi testado** com leitores de tela reais nem por pessoas com deficiência. Testes automáticos encontram só parte dos problemas.
 
-## A experiência
+## Tecnologias
 
-O percurso começa com uma introdução à acessibilidade digital e apresenta situações em que diferentes pessoas podem encontrar obstáculos. No laboratório, o visitante escolhe uma barreira e observa uma alternativa mais acessível. O quiz retoma as ideias centrais. Uma proposta de workshop organiza a discussão e convida os participantes a aplicar o aprendizado em uma pequena atividade.
+HTML5 · CSS3 · JavaScript · WebVTT, sem framework nem build
 
-O projeto também reserva espaço para uma apresentação em vídeo acompanhada de legendas, transcrição textual e interpretação em Libras. Esses formatos ampliam as formas de acompanhar a mensagem e reforçam, na própria experiência, o princípio de que informação importante deve estar disponível por mais de um caminho.
+## Como executar
 
-## Compromisso com a acessibilidade
+Clone o repositório e abra o `index.html` no navegador:
 
-O site foi concebido com navegação por teclado, foco visível, estrutura semântica e opções de leitura como ajuste do tamanho do texto, alto contraste e destaque de links. Esses recursos expressam a proposta do projeto, mas a acessibilidade é um processo contínuo: conteúdos, vídeos e interações devem ser revisados e testados com pessoas que usam diferentes tecnologias e estratégias de acesso.
+```bash
+git clone https://github.com/eubastosdev/projeto_extensao_aria.git
+```
 
-## Como acessar e executar
+Para avançar o vídeo pela barra de tempo, use um servidor local que aceite requisições parciais, como a extensão Live Server do VS Code.
 
-O site está publicado em <https://webparatodos.vercel.app>.
+## Estrutura
 
-Para rodar no seu computador não há instalação nem etapa de build: clone o repositório e abra o arquivo `index.html` no navegador. Para avançar o vídeo pela barra de tempo, use um servidor local que aceite requisições parciais, como a extensão Live Server do VS Code.
+```text
+index.html         Página única, com todas as seções
+css/styles.css     Estilos, alto contraste e telas pequenas
+js/main.js         Ajustes de leitura, laboratório, quiz e player
+images/            Ícone do site e capas dos vídeos
+legendas/          Legenda em .vtt (usada pelo player) e .srt
+videos/            Vídeo principal
+```
 
-## Estrutura do projeto
+Quando `videos/video-libras.mp4` for adicionado, o site passará a exibi-lo ao lado do vídeo principal, com reprodução sincronizada.
 
-| Caminho | Conteúdo |
-|---|---|
-| `index.html` | Página única, com todas as seções do site |
-| `css/styles.css` | Estilos, modo de alto contraste e adaptação a telas pequenas |
-| `js/main.js` | Menu de ajustes de leitura, laboratório, quiz e player de vídeo |
-| `images/` | Ícone do site e capas dos vídeos |
-| `legendas/` | Legenda do vídeo em `.vtt`, usada pelo player, e em `.srt` |
-| `videos/` | Vídeo principal; a versão em Libras entra como `video-libras.mp4` |
+## Autoria e licenças
 
-## Vídeo
+Criado por **Luiz Ricardo** ([@eubastosdev](https://github.com/eubastosdev)).
 
-O vídeo de conscientização foi gerado na plataforma HeyGen, com avatar e voz sintéticos, a partir de um roteiro autoral. Ele tem legenda sincronizada com a fala e transcrição publicada no site.
+- **Código:** [Licença MIT](LICENSE-MIT.txt)
+- **Textos, roteiro, legendas e ilustrações:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Você pode compartilhar e adaptar, inclusive comercialmente, desde que dê o crédito, inclua o link da licença e indique as alterações
+- **Vídeo principal:** gerado na HeyGen, com avatar e voz sintéticos, a partir de roteiro autoral; o arquivo segue os termos da HeyGen
 
-A versão em Libras está em produção. Quando o arquivo `videos/video-libras.mp4` for adicionado, o site passa a exibi-la ao lado do vídeo principal, com reprodução sincronizada.
+Os detalhes estão em [LICENSE.md](LICENSE.md).
 
-## Como a acessibilidade foi verificada
+## Referências
 
-- Verificação automática com axe-core, nas regras da WCAG 2.2 nível AA, em telas de 320, 375, 768, 1024 e 1280 pixels: nenhuma violação.
-- Navegação completa pela tecla Tab, contraste do foco, texto ampliado ao máximo e modo de alto contraste.
-- Player testado com o vídeo real, incluindo a legenda.
-
-O site ainda não foi testado com leitores de tela reais nem por pessoas com deficiência. Testes automáticos identificam apenas parte dos problemas de acessibilidade.
-
-## Autoria e licenciamento
-
-**Autoria:** Luiz Ricardo (@eubastosdev).
-
-O código-fonte do projeto está disponível sob a **Licença MIT**. Os textos, roteiros, legendas, ilustrações e demais materiais educativos originais incluídos no projeto estão disponíveis sob a **Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)**. Essa licença permite compartilhar e adaptar o conteúdo, inclusive comercialmente, com o devido crédito ao autor, indicação de alterações e referência à licença.
-
-O escopo de cada licença e os respectivos termos estão em [Licenciamento](LICENSE.md).
-
-## Referências de orientação
-
-- [W3C Web Accessibility Initiative — WCAG em resumo](https://www.w3.org/WAI/standards-guidelines/wcag/glance/)
-- [W3C Web Accessibility Initiative — mídia acessível](https://www.w3.org/WAI/media/av/)
+- [WCAG em resumo, W3C WAI](https://www.w3.org/WAI/standards-guidelines/wcag/glance/)
+- [Mídia acessível, W3C WAI](https://www.w3.org/WAI/media/av/)
