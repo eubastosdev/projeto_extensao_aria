@@ -47,7 +47,7 @@ HTML5 · CSS3 · JavaScript · WebVTT, sem framework nem build
 
 ## Como executar
 
-Clone o repositório e abra o `index.html` no navegador:
+Clone o repositório e abra o arquivo `projeto_extensao_aria/index.html` no navegador:
 
 ```bash
 git clone https://github.com/eubastosdev/projeto_extensao_aria.git
